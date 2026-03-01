@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>OpenClaw Dashboard</h1>
+    
+    <section id="tasks">
+        <h2>Open Tasks</h2>
+        <div id="task-list"></div>
+        <form id="task-form">
+            <input type="text" id="task-desc" placeholder="Task Description" required>
+            <select id="task-priority">
+                <option value="High">High</option>
+                <option value="Med">Med</option>
+                <option value="Low">Low</option>
+            </select>
+            <button type="submit">Add Task</button>
+        </form>
+    </section>
+    
+    <section id="suggestions">
+        <h2>Suggestions & New Ideas</h2>
+        <div id="suggestion-list"></div>
+        <form id="suggestion-form">
+            <input type="text" id="suggestion-desc" placeholder="Suggestion/Idea" required>
+            <button type="submit">Add Suggestion</button>
+        </form>
+    </section>
+    
+    <section id="market-research">
+        <h2>Market Research</h2>
+        <p>Categories for Notation Labs and LeakSecure (e.g., Data Security, Lab Tech).</p>
+        <div id="research-list"></div>
+        <form id="research-form">
+            <input type="text" id="research-topic" placeholder="Topic" required>
+            <input type="text" id="research-notes" placeholder="Notes" required>
+            <button type="submit">Add Research</button>
+        </form>
+    </section>
+    
+    <section id="subagents">
+        <h2>Pending Sub-Agent Tasks</h2>
+        <div id="subagent-list"></div>
+        <!-- Placeholder: Integrate with OpenClaw API later -->
+    </section>
+    
+    <section id="news">
+        <h2>News</h2>
+        <div id="news-list"></div>
+        <!-- Placeholder: Pull from RSS or API later -->
+    </section>
+    
+    <script src="script.js"></script>
+</body>
+</html>
